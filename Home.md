@@ -14,6 +14,5 @@
 [Discover Examples](https://www.themoviedb.org/documentation/api/discover)
 
 
-
 #### Git
 [Including a github wiki in a repository as a submodule](http://brendancleary.com/2013/03/08/including-a-github-wiki-in-a-repository-as-a-submodule/)
